@@ -2,7 +2,7 @@ name: Update LG Playlist
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '0 */2 * * *'   # every 2 hours, on the hour (UTC)
   workflow_dispatch:
   push:
     branches:
