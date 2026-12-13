@@ -25,14 +25,14 @@
     "X-Device-Publish-Flag": "N"
   },
   "authentication": {
-    "refreshToken": "a7d3e6a8-2f10-4a96-858e-95a6de1d0b16:1797715951",
+    "refreshToken": "6b95c529-55c8-45d8-95f8-26431c721745:1797758807",
     "deviceUniqueID": "8c2f1866ab3e561ecbf18d9ebaa754d69db0973b14bb601344e43cae2b56f6277888ff20c6b419ea21cb3ea69f7fe7d93726b1ad027e1765cbd1a195e5b26ac4",
     "accessTokenDuration": 6900000,
     "refreshTokenDuration": 604500000,
-    "deviceSecret": "L+XptDPdwqLmAFgHeRaDEj6aWDBfm6Q2R3V1HNr9AWvl5/1g8Inn1mMIAJjCDumuzOF2Tr4frDJB4JboHJxlAoqstKmLOrkP6nB0tiJZq5i/QhbAgRpgpk/zTiNuN3vf6MfS8+mx6VE6sAdMktWqqg==",
-    "accessToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJraWMudHYud2lzZWxnLmNvbSIsImF1ZCI6WyJ3aXNlbGcuY29tIl0sImlhdCI6MTc5NzExMTE1MSwiZXhwIjoxNzk3MTE4MzUxLCJtYWNBZGRyZXNzIjoiOGMyZjE4NjZhYjNlNTYxZWNiZjE4ZDllYmFhNzU0ZDY5ZGIwOTczYjE0YmI2MDEzNDRlNDNjYWUyYjU2ZjYyNzc4ODhmZjIwYzZiNDE5ZWEyMWNiM2VhNjlmN2ZlN2Q5MzcyNmIxYWQwMjdlMTc2NWNiZDFhMTk1ZTViMjZhYzQifQ.MuJTkf_oyNmifEiTgO7p1tQBSznRuC98iUlxUNS_SO4"
+    "deviceSecret": "RTweuDjPtzYHAa7yg+UhDUKI5QZ/H2u12FJjIgaSITOgc4zfn0Vlo+mv86FUuEAx6WeFqzdoo5IJxKD57REPMpkLSar39OP48Y9mZtPpgLipW58LwLI+72GjPICBm+YdaANF2BHsfK1cEsOCio4m7A==",
+    "accessToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJraWMudHYud2lzZWxnLmNvbSIsImF1ZCI6WyJ3aXNlbGcuY29tIl0sImlhdCI6MTc5NzE1NDAwNywiZXhwIjoxNzk3MTYxMjA3LCJtYWNBZGRyZXNzIjoiOGMyZjE4NjZhYjNlNTYxZWNiZjE4ZDllYmFhNzU0ZDY5ZGIwOTczYjE0YmI2MDEzNDRlNDNjYWUyYjU2ZjYyNzc4ODhmZjIwYzZiNDE5ZWEyMWNiM2VhNjlmN2ZlN2Q5MzcyNmIxYWQwMjdlMTc2NWNiZDFhMTk1ZTViMjZhYzQifQ.VI5uDGtDqAMciDE6sj8pz_OwqIE2tmlhKsx5pU1Iits"
   },
   "cluster": "KIC",
   "country": "NZ",
-  "saved_at_unix": 1797111151.4053476
+  "saved_at_unix": 1797154008.0615792
 }
