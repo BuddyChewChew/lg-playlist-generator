@@ -48,7 +48,10 @@ jobs:
 
           root = ET.Element('tv', {'generator-info-name': 'LG Channels EPG (Combined)'})
           for f in files:
-              tree = ET.parse(f)
+              try:
+                  tree = ET.parse(f)
+              except ET.ParseError as error:
+                  raise SystemExit(f'Malformed XML in {f}: {error}') from error
               for child in tree.getroot():
                   root.append(child)
 
