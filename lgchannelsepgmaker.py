@@ -192,25 +192,40 @@ def normalize(data, channel_ids=None):
 
 def xmltv_bytes(data):
     root = ET.Element('tv', {'generator-info-name': 'LG Channels EPG'})
+
+    def xml_safe(value):
+        if value is None:
+            return ''
+        text = str(value)
+        return ''.join(
+            char if (
+                char in '\t\n\r'
+                or '\u0020' <= char <= '\ud7ff'
+                or '\ue000' <= char <= '\ufffd'
+                or '\U00010000' <= char <= '\U0010ffff'
+            ) else '\ufffd'
+            for char in text
+        )
+
     def date(value):
         return datetime.fromtimestamp(value, timezone.utc).strftime('%Y%m%d%H%M%S +0000')
     for channel in data['channels']:
-        element = ET.SubElement(root, 'channel', {'id': channel['id']})
-        ET.SubElement(element, 'display-name', {'lang': data.get('language', 'en')}).text = channel['name']
+        element = ET.SubElement(root, 'channel', {'id': xml_safe(channel['id'])})
+        ET.SubElement(element, 'display-name', {'lang': xml_safe(data.get('language', 'en'))}).text = xml_safe(channel['name'])
         if channel['logo']:
-            ET.SubElement(element, 'icon', {'src': channel['logo']})
+            ET.SubElement(element, 'icon', {'src': xml_safe(channel['logo'])})
     for channel in data['channels']:
         for event in channel['programmes']:
-            element = ET.SubElement(root, 'programme', {'channel': channel['id'], 'start': date(event['start']), 'stop': date(event['stop'])})
-            ET.SubElement(element, 'title', {'lang': data.get('language', 'en')}).text = event['title']
+            element = ET.SubElement(root, 'programme', {'channel': xml_safe(channel['id']), 'start': date(event['start']), 'stop': date(event['stop'])})
+            ET.SubElement(element, 'title', {'lang': xml_safe(data.get('language', 'en'))}).text = xml_safe(event['title'])
             for field, tag in [('description', 'desc'), ('category', 'category')]:
                 if event[field]:
-                    ET.SubElement(element, tag, {'lang': data.get('language', 'en')}).text = event[field]
+                    ET.SubElement(element, tag, {'lang': xml_safe(data.get('language', 'en'))}).text = xml_safe(event[field])
             if event['image']:
-                ET.SubElement(element, 'icon', {'src': event['image']})
+                ET.SubElement(element, 'icon', {'src': xml_safe(event['image'])})
             if event['rating']:
                 rating = ET.SubElement(element, 'rating')
-                ET.SubElement(rating, 'value').text = event['rating']
+                ET.SubElement(rating, 'value').text = xml_safe(event['rating'])
     return ET.tostring(root, encoding='utf-8', xml_declaration=True)
 
 
