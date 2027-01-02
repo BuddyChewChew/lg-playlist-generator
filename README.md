@@ -4,6 +4,7 @@ This repo runs two different scripts:
 
 - `lgchannelsepgmaker.py` — pulls all **33 regions** (per-region playlists + a combined `all.m3u`)
 - `lg_gen.py` — pulls the **US only** playlist from the US web API
+- All playlists auto load the (EPG) with the .m3u 
 
 Channel counts are from the live LG API (Jan 2027). Some channels are **geo-blocked** to their region (mostly Pluto TV-hosted streams and some regional channels) and only play from a matching-region connection. 39 channels are **DRM-protected** (Widevine/DASH) and will not play in normal IPTV players; counts in parentheses show the total after `--skip-drm`.
 
